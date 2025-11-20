@@ -1,0 +1,82 @@
+.sentence1::before {
+    content: "Hello";
+    color: blue;
+    font-weight: 1000;
+    font-size: 50px;
+}
+
+.sentence2::before {
+    content: "Life";
+    color: rgb(17, 239, 87);
+    font-size: 25px;
+}
+
+.word1::after {
+    content: "apple";
+    color: greenyellow;
+    font-weight: 500;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+.word2::after {
+    content: " Parpi";
+    color: aqua;
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.cont1 {
+    width: 150px;
+    height: 150px;
+    background-color: brown;
+}
+
+.cont1::first-letter {
+    font-size: 20px;
+    color: aqua;
+    font-weight: bold;
+}
+
+.cont1::after {
+    content: " brown";
+}
+
+.cont1::first-line {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.cont2 {
+    width: 500px;
+    height: 700px;
+    background-color: royalblue;
+
+}
+
+.cont2::before {
+    content: "Much bigger" ;
+    font-size: 100px;
+}
+
+.cont2::first-line {
+    color: red;
+    font-weight: 700;  
+}
+
+.cont2::first-letter {
+    font-size: 50px;
+}
+
+.cont3::before {
+    content: "--------------------------------"
+}
+
+.cont3::after {
+    content: "--------------------------------"
+}
+
+.cont3 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
